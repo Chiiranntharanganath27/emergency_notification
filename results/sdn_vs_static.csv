@@ -1,0 +1,9 @@
+flood_mbps_each,mode,total_background_mbps,application_delivery_loss_percent,avg_latency_s,delivery_percent,failed,p95_latency_s,recipient_deliveries,recipient_expected,registered,retransmissions,sent
+0.0,static,0.0,0.0,0.0151,100.0,0,0.0307,60,60,3,0,20
+0.0,sdn,0.0,0.0,0.0444,100.0,0,0.2904,60,60,3,0,20
+3.0,static,6.0,0.0,0.0533,100.0,0,0.1918,60,60,3,0,20
+3.0,sdn,6.0,0.0,0.0211,100.0,0,0.0709,60,60,3,0,20
+6.0,static,12.0,13.33,0.6041,60.0,8,2.2005,52,60,3,29,20
+6.0,sdn,12.0,6.67,0.202,80.0,4,0.8635,56,60,3,9,20
+10.0,static,20.0,31.11,1.3225,50.0,10,2.3701,31,45,3,29,20
+10.0,sdn,20.0,30.0,1.0221,25.0,15,2.6548,42,60,3,34,20

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+.venv/
+logs_one_command_controller.txt
